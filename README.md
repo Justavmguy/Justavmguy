@@ -1,4 +1,4 @@
-## Hi there 👋
+## Welcome to a new world of iOS sideloading.
 
 <!--
 **Justavmguy/Justavmguy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+This is me. It really is. 
+
+I'm a person who loves changing READMEs, so I thought, "Why not make my _own_?" And so, here I am. I finally decided it was time to do this. To finally make my own.
+
+My main projects are StarCatcher (An iOS game) and RushTale (The browser edition).
+
+>  [!WARNING]
+>  **ALL OF MY FORKED REPOS MAY BE OUT OF DATE OR NOT MAINTAINED. THE ONLY ONES I MAINTAIN ARE StarCatcher AND RushTale for browser!**
